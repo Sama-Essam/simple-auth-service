@@ -1,0 +1,12 @@
+services:
+  auth-service:
+    # 1. Build from the Dockerfile in the current directory
+    build: .
+    
+    ports:
+      # 2. Map host port 3000 to container port 3000
+      - "3000:3000"
+      
+    environment:
+      # 3. Set the environment variable
+      NODE_ENV: production
